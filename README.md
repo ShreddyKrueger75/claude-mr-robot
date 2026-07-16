@@ -1,5 +1,7 @@
 # Mr Robot — an adversarial pre-ship review skill for Claude Code
 
+!["youre always on your computer" well ur always on my nerves](mr%20robot.jpg)
+
 Hello, friend.
 
 Mr Robot is a [Claude Code skill](https://code.claude.com/docs/en/skills) that runs a hostile, paranoid review pass on your work before you ship it. It assumes the change is broken and hunts for where — untested paths, unstated assumptions, silent failures, the clever part you're proud of that's hiding the bug.
