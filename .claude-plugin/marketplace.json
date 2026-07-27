@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mr-robot",
+  "description": "An adversarial pre-ship review skill for Claude Code",
+  "owner": {
+    "name": "John LaCroix",
+    "email": "hello@johnlacroix.com"
+  },
+  "plugins": [
+    {
+      "name": "mr-robot",
+      "description": "An adversarial pre-ship review skill for Claude Code — assumes your work is broken and hunts for where.",
+      "source": ".",
+      "version": "1.0.0",
+      "author": {
+        "name": "John LaCroix",
+        "email": "hello@johnlacroix.com"
+      },
+      "homepage": "https://github.com/ShreddyKrueger75/claude-mr-robot",
+      "repository": "https://github.com/ShreddyKrueger75/claude-mr-robot",
+      "license": "MIT",
+      "keywords": ["code-review", "adversarial-review", "red-team", "pre-ship", "qa"]
+    }
+  ]
+}
